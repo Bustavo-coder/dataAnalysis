@@ -1,0 +1,19 @@
+Activate the Python enviroment
+<venv>/bin/activate
+pip install pandas
+pip install jupter lab
+juoyter lab to run the lab
+
+working on a dataset
+    Desribe and Know the dataset
+    -describe()
+    -shape() returns size
+    -corelation(Num)
+    -how many nulls we have
+    -check the datatype
+Clean the data
+    -fill numerical with (0)
+    fil categroical with the mode(Most common number)
+When NaN In a column is greater than the real values (drop the column)
+.astype({"Coulun Name" : int})
+.info for the datatype
